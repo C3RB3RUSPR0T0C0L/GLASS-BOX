@@ -1,0 +1,16 @@
+# GlassBox Cinematic Prelude
+# Read-only inventory commands only. No scanning, exploit, payload, or session action.
+version
+db_status
+workspace -a glassbox_show
+workspace glassbox_show
+reload_all
+search type:post name:glassbox
+info post/multi/gather/glassbox_trace
+sessions -l
+jobs -l
+hosts
+services
+vulns
+exit -y
+

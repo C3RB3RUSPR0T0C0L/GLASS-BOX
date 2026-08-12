@@ -1,0 +1,9 @@
+# GlassBox custom module runner.
+# Prerequisite: an authorized session you opened in your isolated lab.
+# Edit SESSION and RUN_ID before use.
+use post/multi/gather/glassbox_trace
+set SESSION 1
+set CONFIRM I-AUTHORIZE-THIS-LAB
+# set RUN_ID 00000000-0000-4000-8000-000000000000
+run
+

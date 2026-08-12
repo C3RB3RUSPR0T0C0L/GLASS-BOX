@@ -1,0 +1,8 @@
+<!-- Add this localfile block inside <ossec_config> on the lab endpoint. -->
+<localfile>
+  <location>/var/log/glassbox/events.jsonl</location>
+  <log_format>json</log_format>
+  <label key="lab.name">glassbox</label>
+  <label key="lab.scope">authorized-student-lab</label>
+</localfile>
+

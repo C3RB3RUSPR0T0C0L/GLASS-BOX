@@ -1,0 +1,8 @@
+<!-- Add this localfile block inside <ossec_config> on the Windows lab endpoint. -->
+<localfile>
+  <location>C:\ProgramData\GlassBox\events.jsonl</location>
+  <log_format>json</log_format>
+  <label key="lab.name">glassbox</label>
+  <label key="lab.scope">authorized-student-lab</label>
+</localfile>
+

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glassbox-lab"
+version = "0.2.0"
+description = "A visual, lab-restricted purple-team telemetry instrument for Kali Linux and Wazuh."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "GlassBox Student Project" }]
+dependencies = ["rich>=13.7,<15"]
+
+[project.scripts]
+glassbox = "glassbox.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["glassbox*"]
